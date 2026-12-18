@@ -1,7 +1,7 @@
 # Disposable Email Infrastructure — Statistics
 
-*Generated automatically. Last build: **2026-12-17 02:21 UTC**.*  
-*Last DNS snapshot: **2026-12-17T02:09:55+00:00**.*
+*Generated automatically. Last build: **2026-12-18 02:18 UTC**.*  
+*Last DNS snapshot: **2026-12-18T02:09:01+00:00**.*
 
 This document is regenerated nightly from the bundled [`resolution.sqlite`](../disposable_email/data/) snapshot.
 It captures the live mail infrastructure of the disposable email domains shipped with this package.
@@ -20,13 +20,13 @@ Of **118,225** resolved domains:
 
 | Status | Count | % of resolved |
 |---|---|---|
-| MX_OK | 50,507 | 42.7% |
-| A_ONLY | 3,933 | 3.3% |
-| NXDOMAIN | 29,019 | 24.5% |
-| NO_RECORDS | 813 | 0.7% |
-| TIMEOUT | 33,953 | 28.7% |
+| MX_OK | 50,508 | 42.7% |
+| A_ONLY | 3,955 | 3.3% |
+| NXDOMAIN | 29,031 | 24.6% |
+| NO_RECORDS | 815 | 0.7% |
+| TIMEOUT | 33,916 | 28.7% |
 
-**54,440 domains are mail-reachable today** (46.0%). The remainder are historical: domains that no longer resolve (NXDOMAIN) but are kept on the list because disposable operators frequently re-register such names.
+**54,463 domains are mail-reachable today** (46.1%). The remainder are historical: domains that no longer resolve (NXDOMAIN) but are kept on the list because disposable operators frequently re-register such names.
 
 ## Top disposable mail backends (MX hosts)
 
@@ -35,25 +35,25 @@ Including shared infrastructure (Cloudflare/Google/etc.):
 | MX host | Disposable domains | Total resolved | Shared infra |
 |---|---|---|---|
 | `generator.email` | 8711 | 9247 |  |
-| `route1.mx.cloudflare.net` | 2623 | 2904 | yes |
-| `route2.mx.cloudflare.net` | 2623 | 2904 | yes |
-| `route3.mx.cloudflare.net` | 2623 | 2904 | yes |
-| `email.chatgpt.org.uk` | 1781 | 1794 |  |
-| `mail.wabblywabble.com` | 1648 | 1648 |  |
-| `mail.wallywatts.com` | 1647 | 1647 |  |
-| `park-mx.above.com` | 1276 | 1525 | yes |
-| `aero4.unstablemail.com` | 1182 | 1186 |  |
-| `srv4.unstablemail.com` | 1180 | 1184 |  |
+| `route1.mx.cloudflare.net` | 2630 | 2911 | yes |
+| `route2.mx.cloudflare.net` | 2630 | 2911 | yes |
+| `route3.mx.cloudflare.net` | 2630 | 2911 | yes |
+| `email.chatgpt.org.uk` | 1782 | 1795 |  |
+| `mail.wabblywabble.com` | 1652 | 1652 |  |
+| `mail.wallywatts.com` | 1651 | 1651 |  |
+| `park-mx.above.com` | 1274 | 1523 | yes |
+| `aero4.unstablemail.com` | 1183 | 1187 |  |
+| `srv4.unstablemail.com` | 1181 | 1185 |  |
 | `mx4.beavis99.com` | 840 | 840 |  |
 | `mx4.beavis99.net` | 839 | 839 |  |
 | `aspmx.l.google.com` | 822 | 908 | yes |
 | `alt1.aspmx.l.google.com` | 810 | 894 | yes |
 | `alt2.aspmx.l.google.com` | 803 | 885 | yes |
-| `eforward1.registrar-servers.com` | 790 | 848 | yes |
-| `eforward2.registrar-servers.com` | 790 | 848 | yes |
-| `eforward3.registrar-servers.com` | 790 | 848 | yes |
-| `eforward4.registrar-servers.com` | 790 | 848 | yes |
-| `eforward5.registrar-servers.com` | 790 | 848 | yes |
+| `eforward1.registrar-servers.com` | 791 | 849 | yes |
+| `eforward2.registrar-servers.com` | 791 | 849 | yes |
+| `eforward3.registrar-servers.com` | 791 | 849 | yes |
+| `eforward4.registrar-servers.com` | 791 | 849 | yes |
+| `eforward5.registrar-servers.com` | 791 | 849 | yes |
 
 
 With shared infrastructure excluded (these are the *true* disposable mail backends):
@@ -61,51 +61,51 @@ With shared infrastructure excluded (these are the *true* disposable mail backen
 | MX host | Disposable domains | Total resolved |
 |---|---|---|
 | `generator.email` | 8711 | 9247 |
-| `email.chatgpt.org.uk` | 1781 | 1794 |
-| `mail.wabblywabble.com` | 1648 | 1648 |
-| `mail.wallywatts.com` | 1647 | 1647 |
-| `aero4.unstablemail.com` | 1182 | 1186 |
-| `srv4.unstablemail.com` | 1180 | 1184 |
+| `email.chatgpt.org.uk` | 1782 | 1795 |
+| `mail.wabblywabble.com` | 1652 | 1652 |
+| `mail.wallywatts.com` | 1651 | 1651 |
+| `aero4.unstablemail.com` | 1183 | 1187 |
+| `srv4.unstablemail.com` | 1181 | 1185 |
 | `mx4.beavis99.com` | 840 | 840 |
 | `mx4.beavis99.net` | 839 | 839 |
-| `smtp.yopmail.com` | 761 | 773 |
+| `smtp.yopmail.com` | 760 | 772 |
 | `emailfake.com` | 755 | 770 |
-| `tinyhost.shop` | 389 | 389 |
-| `mx.emlhub.com` | 357 | 357 |
-| `mx2.timeweb.ru` | 345 | 377 |
-| `mx1.timeweb.ru` | 344 | 376 |
+| `tinyhost.shop` | 388 | 388 |
+| `mx.emlhub.com` | 361 | 361 |
+| `mx2.timeweb.ru` | 340 | 372 |
+| `mx1.timeweb.ru` | 339 | 371 |
 | `smtp.215.im` | 334 | 338 |
 | `void.blackhole.mx` | 319 | 322 |
-| `mx2-hosting.jellyfish.systems` | 314 | 332 |
-| `mx3-hosting.jellyfish.systems` | 314 | 332 |
-| `mx1-hosting.jellyfish.systems` | 313 | 331 |
-| `mx156.hostedmxserver.com` | 302 | 500 |
+| `mx2-hosting.jellyfish.systems` | 313 | 331 |
+| `mx3-hosting.jellyfish.systems` | 313 | 331 |
+| `mx1-hosting.jellyfish.systems` | 312 | 330 |
+| `mx156.hostedmxserver.com` | 303 | 501 |
 
 
 ## Top mail IPs by disposable domain count
 
 | IP address | Disposable domains | Total resolved |
 |---|---|---|
-| `91.196.52.205` | 9354 | 9896 |
-| `162.159.205.11` | 2545 | 2816 |
-| `162.159.205.12` | 2545 | 2816 |
-| `162.159.205.13` | 2545 | 2816 |
-| `162.159.205.17` | 2544 | 2816 |
-| `162.159.205.18` | 2544 | 2816 |
-| `162.159.205.19` | 2544 | 2816 |
-| `162.159.205.23` | 2544 | 2816 |
-| `162.159.205.24` | 2544 | 2816 |
-| `162.159.205.25` | 2544 | 2816 |
-| `158.101.127.66` | 1978 | 1979 |
-| `78.47.124.133` | 1901 | 1901 |
-| `94.130.108.80` | 1901 | 1901 |
-| `201.3.122.6` | 1678 | 1696 |
-| `116.202.9.167` | 1536 | 1536 |
-| `46.101.111.206` | 1536 | 1536 |
-| `142.132.166.12` | 1518 | 1518 |
-| `188.166.111.252` | 1518 | 1518 |
-| `103.224.212.34` | 1207 | 1446 |
-| `146.190.212.90` | 1136 | 1140 |
+| `91.196.52.205` | 9355 | 9897 |
+| `162.159.205.23` | 2552 | 2824 |
+| `162.159.205.24` | 2552 | 2824 |
+| `162.159.205.25` | 2552 | 2824 |
+| `162.159.205.17` | 2551 | 2823 |
+| `162.159.205.18` | 2551 | 2823 |
+| `162.159.205.19` | 2551 | 2823 |
+| `162.159.205.11` | 2550 | 2821 |
+| `162.159.205.12` | 2550 | 2821 |
+| `162.159.205.13` | 2550 | 2821 |
+| `158.101.127.66` | 1980 | 1981 |
+| `78.47.124.133` | 1910 | 1910 |
+| `94.130.108.80` | 1910 | 1910 |
+| `201.3.122.6` | 1679 | 1697 |
+| `116.202.9.167` | 1540 | 1540 |
+| `46.101.111.206` | 1540 | 1540 |
+| `142.132.166.12` | 1522 | 1522 |
+| `188.166.111.252` | 1522 | 1522 |
+| `103.224.212.34` | 1206 | 1445 |
+| `146.190.212.90` | 1137 | 1141 |
 
 
 ## Inferred candidates pipeline
@@ -113,7 +113,7 @@ With shared infrastructure excluded (these are the *true* disposable mail backen
 | Metric | Value |
 |---|---|
 | High-confidence disposable MX hosts (≥5 disposables, not shared) | 424 |
-| High-confidence disposable IPs | 1,089 |
+| High-confidence disposable IPs | 1,078 |
 | Promoted to `domains_inferred.txt` | 4 |
 
 
@@ -121,7 +121,7 @@ A candidate domain (sourced from Certificate Transparency logs) is promoted to `
 
 ## Possible upstream false positives (phase 3b)
 
-**8005 domains** in `domains.txt` resolve *only* to MX hosts on the shared-infra allowlist (Google Workspace, Microsoft 365, Cloudflare Email Routing, etc.). These may be legitimate businesses incorrectly listed upstream — or shell domains owned by disposable operators who happen to use mainstream mail. Review manually; this script does NOT auto-remove them.
+**8010 domains** in `domains.txt` resolve *only* to MX hosts on the shared-infra allowlist (Google Workspace, Microsoft 365, Cloudflare Email Routing, etc.). These may be legitimate businesses incorrectly listed upstream — or shell domains owned by disposable operators who happen to use mainstream mail. Review manually; this script does NOT auto-remove them.
 
 | Listed disposable | MX (shared infra) |
 |---|---|
@@ -157,7 +157,7 @@ A candidate domain (sourced from Certificate Transparency logs) is promoted to `
 | `0rg.fr` | `mx1.mail.ovh.net` |
 
 
-*… and 7,975 more. Full list available by querying the SQLite directly.*
+*… and 7,980 more. Full list available by querying the SQLite directly.*
 
 
 ---
